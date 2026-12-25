@@ -1,0 +1,4 @@
+# keep the files exactly as they are
+*.xmodel -text
+*.txt -text
+*.png binary

@@ -1,0 +1,109 @@
+GE SpinArchy 985 - shapes and groups for BFLS and Showstopper sequences
+=======================================================================
+
+Two files, one per arch (left and right, seen from the front):
+  GE SpinArchy 985 Left (BFLS + Showstopper names).xmodel
+  GE SpinArchy 985 Right (BFLS + Showstopper names).xmodel
+
+What it does: effects that BFLS and Showstopper put on their spin arches
+find your arches with Auto Map.
+
+Only for the ORIGINAL GE SpinArchy with 985 LEDs.
+Not for the Elite (839) or the Mini.
+Tested only with xLights 2026.21. If yours is older, update first.
+
+
+1. BACKUP
+---------
+Make a copy of your whole show folder and keep it.
+
+
+2. IS THERE ALREADY A SPIN ARCH IN YOUR LAYOUT?
+-----------------------------------------------
+For example an older model of your 985 arch (any name), or the arches
+that came with a BFLS or Showstopper layout?
+If not, go to step 3.
+
+a) Do you have your own sequences with effects on the old arch?
+   Then do all steps in a COPY of your show folder first. When you open
+   such a sequence afterwards, xLights may ask what to do with the missing
+   arch. Do NOT choose delete, that removes its effects. Choose rename or
+   map, and pick "Spin Arch - Left" or "Spin Arch - Right".
+   Some shapes may have new names. In one older 985 model, "Arches" is
+   now "SS Arches", and "Arch 1" to "Arch 7" are now "SS Arch 1" to
+   "SS Arch 7". Check the result before you save the sequence.
+b) Close any open sequence. Otherwise xLights can delete its effects
+   together with the arch.
+c) Write down controller, port, position and size of the old arches, and
+   the whole-yard groups they are in (All, All Lawn Props ...).
+d) Delete the old models of these arches, and vendor spin arches you do
+   not own (for example "Spin Arch - Left Middle"). If they stay, Auto Map
+   puts effects on them too. Leave the groups.
+   Do you really own another spin arch, for example a Mini? Keep that one.
+   After Auto Map, check what it got.
+
+Do not use "Replace Model(s) With This Model". It drops the vendor name
+and the aliases, and with the setting "Do not change destination models'
+groups" the new groups are lost too.
+
+
+3. IMPORT
+---------
+a) Layout tab: click the "Import Custom" button, draw a box in the preview
+   and choose the LEFT file. When it is done, do the same with the RIGHT
+   file.
+b) List of groups: leave all ticked and click OK. Do not click Cancel.
+   Only exception: if your layout had a group "01.05.0GRP ALL ARCHES" with
+   other arches in it before you started, untick that one - in both files.
+   If the group is empty, or came with the LEFT file, leave it ticked.
+c) "Should I import aliases from the base model?"  -> YES
+d) "Would you like to add this model to the existing groups?"  -> YES
+   (may come with either file)
+
+If you now see ARCH groups ending in _1, for example
+"Spin Arches - Stars_1", question d) was answered with No. Go back to your
+backup and import again. Other groups ending in _1 (Branches_1,
+Icicles_1 ...) belong to vendor layouts. Leave them alone.
+
+
+4. SET UP
+---------
+a) Set controller, port, position and size of both arches.
+b) In the model list, right-click each arch > "Add Selections to Existing
+   Groups" and tick your whole-yard groups (All, All Lawn Props ...).
+   Many songs light the arches only through such a group.
+
+
+5. CHECK YOUR ARCH
+------------------
+Light single LEDs (Tools > Test) and look from the front:
+  LED 1    bottom, just right of the middle
+  LED 105  outermost arc, bottom left
+  LED 153  outermost arc, top
+  LED 201  outermost arc, bottom right
+If this does not fit, your arch is wired differently and these files are
+not right for it. Go back to your backup.
+
+
+6. IMPORT A SONG
+----------------
+Import > Import Effects > Auto Map.
+Then map the vendor's whole-yard rows ("All", "EVERYTHING ...") to your
+own whole-yard group, if Auto Map did not do it.
+
+
+GOOD TO KNOW
+------------
+- Songs for four arches: effects made just for the two middle arches are
+  left out.
+- Only one arch? Import only its file. Effects made just for the other
+  side are left out.
+- Red Christmas (Showstopper): the vendor's left arch is mirrored, this
+  one is not. Its chases run parallel instead of symmetrically.
+- A few effects look slightly different, because this arch has more LEDs
+  than the vendors' arches.
+- Songs from other vendors: after Auto Map, open the shape rows under your
+  arches (above all "Matrix", "Stars", "Spinner", "Arch") and clear every
+  one that got the effects of a different prop.
+
+Not an official BFLS or Showstopper product.
