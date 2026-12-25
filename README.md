@@ -42,5 +42,3 @@ This is a hobby project, so an answer can take a few days.
 ## Use
 
 Free for your own light show. Please don't sell the files.
-
-BFLS and Showstopper are fine with me sharing this. It is not an official product of either of them.
