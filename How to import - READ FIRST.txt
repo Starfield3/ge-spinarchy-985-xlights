@@ -1,6 +1,8 @@
 GE SpinArchy 985 - shapes and groups for BFLS and Showstopper sequences
 =======================================================================
 
+Version 1.1
+
 Two files, one per arch (left and right, seen from the front):
   GE SpinArchy 985 Left (BFLS + Showstopper names).xmodel
   GE SpinArchy 985 Right (BFLS + Showstopper names).xmodel
@@ -11,6 +13,9 @@ find your arches with Auto Map.
 Only for the ORIGINAL GE SpinArchy with 985 LEDs.
 Not for the Elite (839) or the Mini.
 Tested only with xLights 2026.21. If yours is older, update first.
+
+ALREADY USING VERSION 1.0? Do NOT delete your arches. Skip steps 1 to 6 and
+go to "UPDATE FROM VERSION 1.0" further down.
 
 
 1. BACKUP
@@ -90,6 +95,28 @@ not right for it. Go back to your backup.
 Import > Import Effects > Auto Map.
 Then map the vendor's whole-yard rows ("All", "EVERYTHING ...") to your
 own whole-yard group, if Auto Map did not do it.
+
+
+UPDATE FROM VERSION 1.0
+-----------------------
+Version 1.1 only repairs the petals. You keep your arches, with all their
+settings and groups.
+a) Make a copy of your show folder and close any open sequence.
+b) Layout tab: select the left arch. In its settings, click the line
+   "SubModels (263)" and then the "..." button. The window "Model
+   Definitions" opens. Go to the tab "SubModels".
+c) Import... > "Import SubModels From File" and choose the LEFT file.
+d) In the list, leave all ticked and click OK. Did you change shapes
+   yourself? Then tick only the ones that start with "Petal".
+e) "Would you Like to Override Them ALL?"  -> YES
+   No question? Then you chose the old file, or this arch is already
+   up to date.
+f) Click OK in the "Model Definitions" window. Then do the same for the
+   right arch with the RIGHT file.
+g) Save the layout and render your sequences again.
+
+The petals are now at the end of the shape list. That only matters if you
+put your own effects directly on single petals.
 
 
 GOOD TO KNOW

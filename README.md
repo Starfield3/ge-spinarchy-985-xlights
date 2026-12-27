@@ -6,13 +6,15 @@ Do you own the original GE SpinArchy with **985 LEDs**? When you import a BFLS o
 
 ## Download
 
-Open the [latest release](../../releases/latest) and download `GE-SpinArchy-985-xLights-v1.0.zip` (not "Source code"). It contains:
+Open the [latest release](../../releases/latest) and download `GE-SpinArchy-985-xLights-v1.1.zip` (not "Source code"). It contains:
 
 - `GE SpinArchy 985 Left (BFLS + Showstopper names).xmodel`
 - `GE SpinArchy 985 Right (BFLS + Showstopper names).xmodel`
 - `How to import - READ FIRST.txt`
 
 **Make a copy of your show folder and read the [import guide](How%20to%20import%20-%20READ%20FIRST.txt) before you import.** The order of the steps matters, above all if your layout already has a spin arch.
+
+Already using version 1.0? The guide shows how to update without importing the arches again.
 
 ## What you get
 
